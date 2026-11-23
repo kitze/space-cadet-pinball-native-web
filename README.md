@@ -174,17 +174,12 @@ No\-WASM native web prototype of Space Cadet Pinball with TypeScript, Canvas, an
       Link building that works: real backlinks from hundreds of high-DR sites, done for you or self-serve.
     </td>
     <td width="33%" valign="top">
-      <a href="https://outmano.com/?ref=kitze%2Fspace-cadet-pinball-native-web"><img src="https://outmano.com/icon-512.png" width="40" alt="Outmano logo"></a><br>
-      <strong><a href="https://outmano.com/?ref=kitze%2Fspace-cadet-pinball-native-web">Outmano</a></strong><br>
-      AI agents that watch your competitors so you don&#39;t have to
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
       <a href="https://mixpost.app/?utm_source=kitze&amp;utm_medium=sponsor&amp;utm_campaign=kitze-sponsor&amp;ref=kitze%2Fspace-cadet-pinball-native-web"><img src="https://mixpost.s3.eu-central-1.amazonaws.com/remote-access/logo-symbol.png" width="40" alt="Mixpost logo"></a><br>
       <strong><a href="https://mixpost.app/?utm_source=kitze&amp;utm_medium=sponsor&amp;utm_campaign=kitze-sponsor&amp;ref=kitze%2Fspace-cadet-pinball-native-web">Mixpost</a></strong><br>
       Self-hosted social media scheduler. Pay once.
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://synteq.com/?ref=kitze%2Fspace-cadet-pinball-native-web"><img src="https://media.gifs.so/sponsors/kitze-io/synteq.png" width="40" alt="Synteq logo"></a><br>
       <strong><a href="https://synteq.com/?ref=kitze%2Fspace-cadet-pinball-native-web">Synteq</a></strong><br>
@@ -195,19 +190,19 @@ No\-WASM native web prototype of Space Cadet Pinball with TypeScript, Canvas, an
       <strong><a href="https://kraken.io/?ref=kitze%2Fspace-cadet-pinball-native-web">Kraken.io</a></strong><br>
       We optimize your images, to save you bandwidth, make your websites faster, make your customers less frustrated, and reduce your CDN costs.
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://www.opensourcealternatives.to/?ref=kitze%2Fspace-cadet-pinball-native-web"><img src="https://www.opensourcealternatives.to/logo.png" width="40" alt="Open Source Alternatives logo"></a><br>
       <strong><a href="https://www.opensourcealternatives.to/?ref=kitze%2Fspace-cadet-pinball-native-web">Open Source Alternatives</a></strong><br>
       Best Open Source Alternatives to Paid Software. Type anything and It answers with the right open source alternatives.
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://watasu.io/?utm_source=pwnwatch&amp;utm_medium=sponsor&amp;utm_campaign=sidebar&amp;ref=kitze%2Fspace-cadet-pinball-native-web"><img src="https://media.gifs.so/sponsors/kitze-io/watasu.png" width="40" alt="WATASU logo"></a><br>
       <strong><a href="https://watasu.io/?utm_source=pwnwatch&amp;utm_medium=sponsor&amp;utm_campaign=sidebar&amp;ref=kitze%2Fspace-cadet-pinball-native-web">WATASU</a></strong><br>
       Hosting for your vibe-coded app
     </td>
-    <td width="33%" valign="top">
+    <td width="67%" colspan="2" valign="top">
       <strong><a href="https://www.kitze.io/sponsors?ref=kitze%2Fspace-cadet-pinball-native-web">Your product here</a></strong><br>
       Reach developers in every kitze repo.
     </td>
